@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tortugas on Terminal</title>
+    <link>http://localhost:1313/tortugas/</link>
+    <description>Recent content in Tortugas on Terminal</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 21 Oct 2025 15:44:33 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/tortugas/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Curiosidades sobre algunas tortugas</title>
+      <link>http://localhost:1313/tortugas/curiosidades/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/tortugas/curiosidades/</guid>
+      <description>Mas curiosidades sobre las tortugas El Fascinante Mundo de las Tortugas Las tortugas son reptiles antiguos que han habitado la Tierra por más de 200 millones de años.&#xA;Su característica más notable es su caparazón, una estructura ósea que les brinda protección y soporte.&#xA;Tortugas Marinas Las tortugas marinas viven en los océanos y son expertas nadadoras.&#xA;Migran grandes distancias y salen a la orilla solo para poner sus huevos.</description>
+    </item>
+    <item>
+      <title>Informacion</title>
+      <link>http://localhost:1313/tortugas/informacion/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/tortugas/informacion/</guid>
+      <description>Informacion basica sobre las tortugas Introducción a las Tortugas Las tortugas son reptiles del orden Testudines, conocidos por su característico caparazón que protege su cuerpo.&#xA;Han habitado la Tierra durante más de 200 millones de años, lo que las convierte en uno de los grupos más antiguos de vertebrados existentes.&#xA;Características Generales Las tortugas presentan una serie de rasgos únicos que las distinguen de otros animales:&#xA;Tienen un caparazón duro formado por hueso y cubierto de escamas córneas.</description>
+    </item>
+  </channel>
+</rss>

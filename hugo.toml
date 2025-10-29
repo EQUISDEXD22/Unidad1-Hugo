@@ -1,0 +1,78 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'Marcos Uriel Rodriguez'
+theme = 'hugo-theme-terminal'
+
+pagination.pagerSize = 5
+
+[markup.highlight]
+  noClasses = false
+
+[params]
+  
+  contentTypeName = 'posts'
+
+  
+  showMenuItems = 3
+
+
+  showLanguageSelector = false
+
+
+  fullWidthTheme = false
+
+  centerTheme = false
+
+  autoCover = true
+  
+  showLastUpdated = false
+
+
+
+[params.twitter]
+  creator = ""
+  site = ""
+
+[languages]
+  [languages.en]
+    languageName = 'English'
+    title = "Terminal"
+
+    [languages.en.params]
+      subtitle = 'A simple, retro theme for Hugo'
+      owner = ""
+      keywords = ""
+      copyright = ""
+      menuMore = "Show more"
+      readMore = 'Leer mas'
+      readOtherPosts = "Read other posts"
+      newerPosts = "Newer posts"
+      olderPosts = "Older posts"
+      missingContentMessage = "Page not found..."
+      missingBackButtonLabel = "Back to home page"
+      minuteReadingTime = "min read"
+      words = "words"
+
+      [languages.en.params.logo]
+        logoText = "Marcos Uriel"
+        logoHomeLink = "/"
+
+      [languages.en.menu]
+        [[languages.en.menu.main]]
+          identifier = "Pajaros"
+          name = "Pajaros"
+          url = "/pajaros" #cambiar las url para que tengan dentro los md
+        [[languages.en.menu.main]]
+          identifier = "Tortugas"
+          name = "Tortugas"
+          url = "/tortugas"
+        [[languages.en.menu.main]]
+          identifier = "Serpientes"
+          name = "Serpientes"
+          url = "/serpientes"  
+
+[module]
+  
+[[module.imports]]
+
+

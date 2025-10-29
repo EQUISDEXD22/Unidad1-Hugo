@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Terminal</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on Terminal</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 21 Oct 2025 15:44:33 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Contactos</title>
+      <link>http://localhost:1313/posts/contactos/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/posts/contactos/</guid>
+      <description>Aqui puede contactarme Puedes contactar conmigo a traves de mis redes sociales:&#xA;Instagram: Twitter: O a traves de mi correo electronico:&#xA;Correo: </description>
+    </item>
+    <item>
+      <title>Sobre mi</title>
+      <link>http://localhost:1313/posts/sobre-mi/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/posts/sobre-mi/</guid>
+      <description>Informacion sobre mi: Soy un chico de 22 años que es un apasionado de los animales y se dedica a la crianza de alguno de ellos como pueden ser torutgas, pajaros y serpientes.&#xA;Vivo en España y tengo una parcela donde los animales pueden vivir:&#xA;Tu navegador no soporta videos. </description>
+    </item>
+  </channel>
+</rss>

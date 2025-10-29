@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Serpientes on Terminal</title>
+    <link>http://localhost:1313/serpientes/</link>
+    <description>Recent content in Serpientes on Terminal</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 21 Oct 2025 15:44:33 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/serpientes/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Curiosidades sobre algunas serpientes</title>
+      <link>http://localhost:1313/serpientes/curiosidades/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/serpientes/curiosidades/</guid>
+      <description>Mas curiosidades sobre las serpientes El Fascinante Mundo de las Serpientes Las serpientes son animales reptiles sin patas que habitan casi todos los continentes del planeta.&#xA;Su cuerpo alargado, su forma de desplazarse y su comportamiento misterioso las convierten en criaturas únicas de la naturaleza.&#xA;Serpientes Tropicales Las serpientes tropicales viven en selvas y bosques húmedos, donde abundan presas y escondites.&#xA;Algunos ejemplos conocidos son la boa constrictora y la anaconda verde.</description>
+    </item>
+    <item>
+      <title>Informacion</title>
+      <link>http://localhost:1313/serpientes/informacion/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/serpientes/informacion/</guid>
+      <description>Informacion basica sobre las serpientes Introducción a las Serpientes Las serpientes son reptiles pertenecientes al orden Squamata, el mismo que incluye a los lagartos.&#xA;Se caracterizan por tener un cuerpo alargado y flexible, sin patas, cubierto de escamas y con una lengua bífida que utilizan para detectar olores.&#xA;Características Generales Las serpientes presentan una serie de adaptaciones únicas que las hacen excelentes cazadoras y supervivientes.&#xA;Cuerpo cubierto de escamas resistentes. No poseen párpados ni orejas externas.</description>
+    </item>
+  </channel>
+</rss>

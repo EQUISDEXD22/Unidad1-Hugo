@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Inicio on Terminal</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content in Inicio on Terminal</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 21 Oct 2025 15:44:33 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Contactos</title>
+      <link>http://localhost:1313/posts/contactos/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/posts/contactos/</guid>
+      <description>Aqui puede contactarme Puedes contactar conmigo a traves de mis redes sociales:&#xA;Instagram: Twitter: O a traves de mi correo electronico:&#xA;Correo: </description>
+    </item>
+    <item>
+      <title>Curiosidades sobre algunas serpientes</title>
+      <link>http://localhost:1313/serpientes/curiosidades/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/serpientes/curiosidades/</guid>
+      <description>Mas curiosidades sobre las serpientes El Fascinante Mundo de las Serpientes Las serpientes son animales reptiles sin patas que habitan casi todos los continentes del planeta.&#xA;Su cuerpo alargado, su forma de desplazarse y su comportamiento misterioso las convierten en criaturas únicas de la naturaleza.&#xA;Serpientes Tropicales Las serpientes tropicales viven en selvas y bosques húmedos, donde abundan presas y escondites.&#xA;Algunos ejemplos conocidos son la boa constrictora y la anaconda verde.</description>
+    </item>
+    <item>
+      <title>Curiosidades sobre algunas tortugas</title>
+      <link>http://localhost:1313/tortugas/curiosidades/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/tortugas/curiosidades/</guid>
+      <description>Mas curiosidades sobre las tortugas El Fascinante Mundo de las Tortugas Las tortugas son reptiles antiguos que han habitado la Tierra por más de 200 millones de años.&#xA;Su característica más notable es su caparazón, una estructura ósea que les brinda protección y soporte.&#xA;Tortugas Marinas Las tortugas marinas viven en los océanos y son expertas nadadoras.&#xA;Migran grandes distancias y salen a la orilla solo para poner sus huevos.</description>
+    </item>
+    <item>
+      <title>Curiosidades sobre algunos pajaros</title>
+      <link>http://localhost:1313/pajaros/curiosidades/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/pajaros/curiosidades/</guid>
+      <description>Mas curiosidades sobre algunos pajaros Los pájaros son criaturas maravillosas que habitan en casi todos los rincones del planeta.&#xA;Su capacidad de volar y sus cantos los convierten en seres únicos de la naturaleza.&#xA;Pájaros Tropicales Los pájaros tropicales destacan por sus colores vivos y su canto melodioso.&#xA;Algunos ejemplos son el guacamayo azulamarillo y el tucán toco.&#xA;Guacamayo Azulamarillo Nombre científico: Ara ararauna&#xA;Más información sobre el guacamayo&#xA;Tucán Toco Nombre científico: Ramphastos toco</description>
+    </item>
+    <item>
+      <title>Informacion</title>
+      <link>http://localhost:1313/pajaros/informacion/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/pajaros/informacion/</guid>
+      <description>Informacion basica de los pajaros Introducción a los Pájaros Los pájaros son animales vertebrados que pertenecen al grupo de los aves.&#xA;Se caracterizan por tener plumas, pico sin dientes y por poner huevos con cáscara dura.&#xA;Características Generales Los pájaros presentan una serie de rasgos únicos que los diferencian de otros animales:&#xA;Cuerpo cubierto de plumas. Poseen huesos livianos que facilitan el vuelo. Respiran mediante sacos aéreos que mejoran la oxigenación.</description>
+    </item>
+    <item>
+      <title>Informacion</title>
+      <link>http://localhost:1313/serpientes/informacion/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/serpientes/informacion/</guid>
+      <description>Informacion basica sobre las serpientes Introducción a las Serpientes Las serpientes son reptiles pertenecientes al orden Squamata, el mismo que incluye a los lagartos.&#xA;Se caracterizan por tener un cuerpo alargado y flexible, sin patas, cubierto de escamas y con una lengua bífida que utilizan para detectar olores.&#xA;Características Generales Las serpientes presentan una serie de adaptaciones únicas que las hacen excelentes cazadoras y supervivientes.&#xA;Cuerpo cubierto de escamas resistentes. No poseen párpados ni orejas externas.</description>
+    </item>
+    <item>
+      <title>Informacion</title>
+      <link>http://localhost:1313/tortugas/informacion/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/tortugas/informacion/</guid>
+      <description>Informacion basica sobre las tortugas Introducción a las Tortugas Las tortugas son reptiles del orden Testudines, conocidos por su característico caparazón que protege su cuerpo.&#xA;Han habitado la Tierra durante más de 200 millones de años, lo que las convierte en uno de los grupos más antiguos de vertebrados existentes.&#xA;Características Generales Las tortugas presentan una serie de rasgos únicos que las distinguen de otros animales:&#xA;Tienen un caparazón duro formado por hueso y cubierto de escamas córneas.</description>
+    </item>
+    <item>
+      <title>Sobre mi</title>
+      <link>http://localhost:1313/posts/sobre-mi/</link>
+      <pubDate>Tue, 21 Oct 2025 15:44:33 +0200</pubDate>
+      <guid>http://localhost:1313/posts/sobre-mi/</guid>
+      <description>Informacion sobre mi: Soy un chico de 22 años que es un apasionado de los animales y se dedica a la crianza de alguno de ellos como pueden ser torutgas, pajaros y serpientes.&#xA;Vivo en España y tengo una parcela donde los animales pueden vivir:&#xA;Tu navegador no soporta videos. </description>
+    </item>
+  </channel>
+</rss>
